@@ -1,0 +1,9 @@
+LexFix-Website
+│
+├── index.html
+├── style.css
+├── script.js
+├── admin.html
+├── admin-area.html
+└── images/
+      └── logo.png
